@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - MODEL_NAME=gpt-4o-mini
+      - DB_URL=sqlite:///./atoz.db
+      - INDEX_PATH=./data/faiss_index
+      - DATA_DIR=./data
+    volumes:
+      - ./:/app

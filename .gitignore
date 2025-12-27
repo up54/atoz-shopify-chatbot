@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+chat_analytics.log
+
+# Databases
+*.db
+
+# OS files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Docker
+*.tar
+
+# Data artifacts (keep structure, not data)
+data/*
+!data/.gitkeep
+
+# Node / frontend cache (if any)
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
